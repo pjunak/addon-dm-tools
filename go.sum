@@ -2,12 +2,8 @@ github.com/Masterminds/semver/v3 v3.5.0 h1:kQceYJfbupGfZOKZQg0kou0DgAKhzDg2NZPAw
 github.com/Masterminds/semver/v3 v3.5.0/go.mod h1:4V+yj/TJE1HU9XfppCwVMZq3I84lprf4nC11bSS5beM=
 github.com/dlclark/regexp2 v1.11.0 h1:G/nrcoOa7ZXlpoa/91N3X7mM3r8eIlMBBJZvsz/mxKI=
 github.com/dlclark/regexp2 v1.11.0/go.mod h1:DHkYz0B9wPfa6wondMfaivmHpzrQ3v9q8cnmRbL6yW8=
-github.com/pjunak/ttrpg-codex v0.0.0-20261022075013-1d9e80c189d2 h1:DdhPhW1qG6QrRYKe361NLgvRduPoKk81q+y2AD1i7Ds=
-github.com/pjunak/ttrpg-codex v0.0.0-20261022075013-1d9e80c189d2/go.mod h1:2vf90hEeTUf3i085FgoLpsNX8U4h8P2pcDIZgvQj2Lk=
-github.com/pjunak/ttrpg-codex v0.0.0-20261102202637-0878bcc86853 h1:XDWdpwEea4KDQPrRyGFbc61Pz5iJEu0OsOII8vtx/PM=
-github.com/pjunak/ttrpg-codex v0.0.0-20261102202637-0878bcc86853/go.mod h1:2vf90hEeTUf3i085FgoLpsNX8U4h8P2pcDIZgvQj2Lk=
-github.com/pjunak/ttrpg-codex v0.0.0-20261107032804-46e760f47e05 h1:AL/Q1jUgc0HWexQ73drd/CONKpR9rvJGQ/d7GUufN3M=
-github.com/pjunak/ttrpg-codex v0.0.0-20261107032804-46e760f47e05/go.mod h1:2vf90hEeTUf3i085FgoLpsNX8U4h8P2pcDIZgvQj2Lk=
+github.com/pjunak/ttrpg-codex v0.0.0-20261205185656-cc08600f240a h1:EduVETNHi9XFmppvMPLwvpV7B7cTSk6G/Td+zLoIv8Y=
+github.com/pjunak/ttrpg-codex v0.0.0-20261205185656-cc08600f240a/go.mod h1:OllyiJ6I7kfDYC7WNv6t3xR2pfpw+fvcGVB4/jR4HFA=
 github.com/santhosh-tekuri/jsonschema/v6 v6.0.3 h1:1EYB5IzjZawrrnELUi78f9fPu57HuXjmddZPjrls/28=
 github.com/santhosh-tekuri/jsonschema/v6 v6.0.3/go.mod h1:JXeL+ps8p7/KNMjDQk3TCwPpBy0wYklyWTfbkIzdIFU=
 golang.org/x/text v0.42.0 h1:JbOZXgfeCPU9gacVtYliJqOhD+zhrEqK4LfdpmlUZqI=

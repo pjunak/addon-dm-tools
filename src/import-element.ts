@@ -232,6 +232,7 @@ export function defineImportElement(generation?: string): string {
           node(document, "strong", "", this.#label(this.#selected)),
         );
         const arrow = node(document, "span", "", "→");
+        arrow.dataset["uiIcon"] = "arrow-right";
         arrow.setAttribute("aria-hidden", "true");
         const another = actionButton(document, this.#t("center.chooseAnother"), () =>
           this.#cancel(),
@@ -254,6 +255,8 @@ export function defineImportElement(generation?: string): string {
       const chooser = node(document, "div", "dm-import-chooser"),
         dropzone = node(document, "section", "dm-import-dropzone");
       const icon = node(document, "div", "dm-import-drop-icon", "⌁");
+      icon.dataset["uiIcon"] = "upload";
+      icon.dataset["uiIconSize"] = "lg";
       icon.setAttribute("aria-hidden", "true");
       dropzone.append(
         icon,

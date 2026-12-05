@@ -714,6 +714,8 @@ export function definePlannerElement(generation?: string): string {
         if (index > 0) {
           const separator = document.createElement("span");
           separator.className = "dm-planner-trail-separator";
+          separator.dataset["uiIcon"] = "chevron-right";
+          separator.dataset["uiIconSize"] = "sm";
           separator.setAttribute("aria-hidden", "true");
           separator.textContent = "›";
           nav.append(separator);
