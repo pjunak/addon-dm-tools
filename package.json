@@ -36,11 +36,11 @@
     "node": ">=26"
   },
   "devDependencies": {
-    "@types/node": "26.6.4",
-    "oxlint": "1.87.0",
-    "oxlint-tsgolint": "7.0.2003",
-    "playwright": "1.63.0",
-    "prettier": "3.9.9",
+    "@types/node": "26.6.11",
+    "oxlint": "1.95.0",
+    "oxlint-tsgolint": "7.0.2009",
+    "playwright": "1.65.1",
+    "prettier": "3.10.1",
     "typescript": "7.0.2"
   }
 }
