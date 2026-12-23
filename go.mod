@@ -1,6 +1,6 @@
 module github.com/pjunak/addon-dm-tools
 
-go 1.27.4
+go 1.27.5
 
 require github.com/pjunak/ttrpg-codex v0.0.0-20261205185656-cc08600f240a
 
