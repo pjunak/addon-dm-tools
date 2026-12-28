@@ -297,7 +297,7 @@ export interface MessageKeys {
     | "Ctrl+S saves"
     | "Sections"
     | "▾ pick from a list"
-    | "✎ type freely"
+    | "type freely"
     | "↳ shown because of the choice above"
     | "Settings"
     | "Basics"

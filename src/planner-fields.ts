@@ -1,4 +1,4 @@
-export function option(document: Document, value: string, label: string): HTMLOptionElement {
+function option(document: Document, value: string, label: string): HTMLOptionElement {
   const item = document.createElement("option");
   item.value = value;
   item.textContent = label;

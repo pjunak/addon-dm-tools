@@ -19,7 +19,7 @@ import {
   type ImportPreview,
 } from "./import-model.js";
 
-export const importElementTag = "dm-tools-import-center";
+const importElementTag = "dm-tools-import-center";
 type Phase = "idle" | "discovering" | "previewing" | "committing" | "exporting";
 
 export function defineImportElement(generation?: string): string {

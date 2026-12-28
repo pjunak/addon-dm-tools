@@ -7,7 +7,7 @@ import {
 const planningKinds = ["plotline", "quest", "event", "branch"] as const;
 export type PlanningKind = (typeof planningKinds)[number];
 export type EventType = "story" | "encounter" | "puzzle";
-export type BranchType = "decision" | "condition" | "random";
+type BranchType = "decision" | "condition" | "random";
 
 export interface PlanningItem {
   readonly id: string;
@@ -63,7 +63,7 @@ export interface DmNote {
   readonly anchorIds: readonly string[];
   readonly updatedAt: number;
 }
-export interface PlanningPosition {
+interface PlanningPosition {
   readonly x: number;
   readonly y: number;
 }
@@ -84,13 +84,13 @@ export interface PlanningDataset {
   readonly views: readonly PlanningView[];
 }
 
-export type PlanningIssueCollection =
+type PlanningIssueCollection =
   | "planning_items"
   | "planning_flow_links"
   | "planning_references"
   | "planning_consequences"
   | "dm_notes";
-export type PlanningIssueCode =
+type PlanningIssueCode =
   | "duplicate"
   | "blank"
   | "tags"

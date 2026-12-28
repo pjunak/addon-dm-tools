@@ -2,9 +2,7 @@ import { canvasText, type CanvasMessage, type I18n } from "./messages.js";
 import type { PlanningItem, PlanningView } from "./planning-model.js";
 
 /** The preserved planner's fixed ladder always includes a native 100% stop. */
-export const zoomLevels = [
-  0.35, 0.45, 0.55, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.25, 1.5, 1.75, 2,
-] as const;
+const zoomLevels = [0.35, 0.45, 0.55, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.25, 1.5, 1.75, 2] as const;
 export function stepZoom(current: number, direction: number): number {
   const nearest = zoomLevels.reduce<number>(
     (best, level) => (Math.abs(level - current) < Math.abs(best - current) ? level : best),

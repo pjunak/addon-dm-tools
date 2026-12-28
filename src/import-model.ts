@@ -127,7 +127,7 @@ export function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
 }
 /** The import-adapter contract allows any token of 20 to 200 characters. */
-export function validImportToken(value: unknown): value is string {
+function validImportToken(value: unknown): value is string {
   return typeof value === "string" && value.length >= 20 && value.length <= 200;
 }
 /** The commit receipt kept in this tab, when one is stored and well formed. */

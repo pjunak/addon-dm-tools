@@ -73,7 +73,7 @@ import { planningReader } from "./planning-reader.js";
 import { configurePlannerDialog, plannerShortcuts } from "./planner-dialog.js";
 import { issuesPanel, repairQuestion, type IssueEditorTab } from "./planner-issues-view.js";
 
-export const plannerElementTag = "dm-tools-planner-page";
+const plannerElementTag = "dm-tools-planner-page";
 const cardWidth = 240;
 const cardHeight = 132;
 
@@ -1227,13 +1227,17 @@ export function definePlannerElement(generation?: string): string {
       legend.className = "dm-form-legend";
       for (const text of [
         t("▾ pick from a list"),
-        t("✎ type freely"),
+        t("type freely"),
         t("↳ shown because of the choice above"),
       ]) {
         const entry = document.createElement("span");
         entry.textContent = text;
         legend.append(entry);
       }
+      const pencil = document.createElement("span");
+      pencil.dataset["uiIcon"] = "edit";
+      pencil.setAttribute("aria-hidden", "true");
+      legend.children[1]?.prepend(pencil, " ");
       head.append(heading, nav, legend);
       dialog.append(head);
       configurePlannerDialog(dialog, closeEditor);

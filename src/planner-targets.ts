@@ -11,7 +11,7 @@ import { validPlanningId as validId } from "./planning-model.js";
 const coreCollections = ["characters", "factions", "locations", "mysteries", "artifacts", "events"];
 type Target = Readonly<Record<string, unknown>>;
 type PlanningTargetItem = PlanningChoiceItem;
-export interface CoreReference {
+interface CoreReference {
   readonly collection: string;
   readonly id: string;
   readonly label: string;
