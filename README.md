@@ -1,5 +1,9 @@
 # DM Tools
 
+> **Retired.** Story planning moved to an Obsidian vault, and the TTRPG Codex DM
+> page creates campaign entries in bulk by itself. Version 3.3.2 is the last
+> release; the text below describes it.
+
 DM Tools adds a private story planner and reviewed planning imports to TTRPG
 Codex. The DM overview shows planning totals, shortcuts and recent items.
 Its texts, in English and Czech, live in `message-catalog.v1` files under
